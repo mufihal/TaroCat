@@ -1,0 +1,18 @@
+[
+  {"event_id": "opening", "expression_state": "happy", "dialogue_text": "Psst, sini! Mau main kartu sama aku?"},
+  {"event_id": "home", "expression_state": "happy", "dialogue_text": "Ini lima permainanku. Kamu mau main yang mana?"},
+  {"event_id": "intro:satu-kartu", "expression_state": "explaining", "dialogue_text": "Kamu ambil satu kartu, lalu aku bacakan pesannya. Kartunya bisa muncul tegak atau terbalik, dan artinya ikut berbeda."},
+  {"event_id": "intro:tiga-kartu", "expression_state": "explaining", "dialogue_text": "Kamu ambil tiga kartu, satu per satu. Yang pertama untuk masa lalu, lalu sekarang, lalu masa depan. Di akhir aku rangkum ceritanya."},
+  {"event_id": "intro:cinta", "expression_state": "explaining", "dialogue_text": "Kamu ambil tiga kartu: perasaanmu, yang perlu dilihat, lalu langkahmu. Aku tidak bisa membaca isi hati orang lain, jadi kita fokus ke kamu."},
+  {"event_id": "intro:ya-tidak", "expression_state": "explaining", "dialogue_text": "Pikirkan satu pertanyaan yang bisa dijawab ya atau tidak. Aku lihat kartumu condong ke mana, tapi keputusan tetap di kamu."},
+  {"event_id": "intro:kartu-harian", "expression_state": "explaining", "dialogue_text": "Ambil satu kartu untuk hari ini. Cukup satu, besok kita ambil yang baru."},
+  {"event_id": "pick", "expression_state": "curious", "dialogue_text": "Pilih kartu yang paling menarik perhatianmu. Tidak ada pilihan yang salah."},
+  {"event_id": "reveal", "expression_state": "surprised", "dialogue_text": ""},
+  {"event_id": "read", "expression_state": "mystical", "dialogue_text": ""},
+  {"event_id": "joke", "expression_state": "laughing", "dialogue_text": ""},
+  {"event_id": "waiting", "expression_state": "thinking", "dialogue_text": ""},
+  {"event_id": "result", "expression_state": "celebrating", "dialogue_text": "Selesai! Ambil yang terasa cocok, tinggalkan yang tidak."},
+  {"event_id": "cancel", "expression_state": "sad", "dialogue_text": "Yah, tidak jadi? Tidak apa-apa. Mau coba permainan yang lain?"},
+  {"event_id": "idle", "expression_state": "sleepy", "dialogue_text": "Zzz… oh, kamu masih di situ? Pilih saja satu kartu."},
+  {"event_id": "daily-done", "expression_state": "happy", "dialogue_text": "Kartumu hari ini sudah kita ambil. Yang baru menunggu besok."}
+]

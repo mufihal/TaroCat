@@ -1,0 +1,125 @@
+[
+  {
+    "spread_id": "satu-kartu",
+    "spread_name": "Satu Kartu",
+    "description": "Satu kartu untuk satu pesan. Pas buat jeda sebentar.",
+    "category": "umum",
+    "card_count": 1,
+    "positions": [
+      {
+        "id": "pesan",
+        "label": "Pesan untukmu",
+        "lead": "",
+        "question": "Bagian mana dari pesan ini yang paling terasa buatmu?"
+      }
+    ],
+    "reveal_order": [
+      0
+    ],
+    "result_title": "Pesan untukmu"
+  },
+  {
+    "spread_id": "tiga-kartu",
+    "spread_name": "Tiga Kartu",
+    "description": "Tiga kartu untuk melihat masa lalu, sekarang, dan masa depan.",
+    "category": "umum",
+    "card_count": 3,
+    "positions": [
+      {
+        "id": "masa-lalu",
+        "label": "Masa lalu",
+        "lead": "Ini hal yang ikut membentuk keadaanmu.",
+        "question": "Pelajaran apa yang masih kamu bawa dari sini?"
+      },
+      {
+        "id": "sekarang",
+        "label": "Sekarang",
+        "lead": "Ini yang paling terasa saat ini.",
+        "question": "Apa satu hal kecil yang bisa kamu lakukan hari ini?"
+      },
+      {
+        "id": "masa-depan",
+        "label": "Masa depan",
+        "lead": "Ini arah yang mungkin terbuka, bukan kepastian.",
+        "question": "Kalau arah ini terbuka, apa yang ingin kamu siapkan?"
+      }
+    ],
+    "reveal_order": [
+      0,
+      1,
+      2
+    ],
+    "result_title": "Cerita dari tiga kartumu"
+  },
+  {
+    "spread_id": "cinta",
+    "spread_name": "Cinta",
+    "description": "Tiga kartu tentang perasaan dan hubungan, untuk yang sendiri maupun yang berdua.",
+    "category": "cinta",
+    "card_count": 3,
+    "positions": [
+      {
+        "id": "perasaanmu",
+        "label": "Perasaanmu",
+        "lead": "Ini tentang yang sedang kamu rasakan.",
+        "question": "Bagian mana yang paling jujur buatmu?"
+      },
+      {
+        "id": "yang-perlu-dilihat",
+        "label": "Yang perlu dilihat",
+        "lead": "Ini sisi hubungan yang layak kamu perhatikan.",
+        "question": "Kapan terakhir kali kamu melihat hal ini?"
+      },
+      {
+        "id": "langkahmu",
+        "label": "Langkahmu",
+        "lead": "Ini ide langkah dari sisimu, bukan tebakan isi hati orang lain.",
+        "question": "Hal kecil apa yang bisa kamu mulai minggu ini?"
+      }
+    ],
+    "reveal_order": [
+      0,
+      1,
+      2
+    ],
+    "result_title": "Cerita hatimu"
+  },
+  {
+    "spread_id": "ya-tidak",
+    "spread_name": "Ya atau Tidak",
+    "description": "Satu pertanyaan, satu kartu, satu jawaban: ya, tidak, atau mungkin.",
+    "category": "ya-tidak",
+    "card_count": 1,
+    "positions": [
+      {
+        "id": "jawaban",
+        "label": "Jawaban",
+        "lead": "",
+        "question": "Kalau jawabannya begini, apa yang kamu rasakan?"
+      }
+    ],
+    "reveal_order": [
+      0
+    ],
+    "result_title": "Jawaban kartumu"
+  },
+  {
+    "spread_id": "kartu-harian",
+    "spread_name": "Kartu Harian",
+    "description": "Satu kartu untuk menemani harimu. Kartunya baru lagi setelah tengah malam.",
+    "category": "harian",
+    "card_count": 1,
+    "positions": [
+      {
+        "id": "hari-ini",
+        "label": "Hari ini",
+        "lead": "",
+        "question": "Di bagian mana hari ini pesan ini terasa pas?"
+      }
+    ],
+    "reveal_order": [
+      0
+    ],
+    "result_title": "Kartu harianmu"
+  }
+]

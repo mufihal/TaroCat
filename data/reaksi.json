@@ -1,0 +1,15 @@
+[
+  { "zone": "wajah", "expression": "surprised", "motion": "jolt", "lines": ["Hey, aku bukan kartu!", "Eh! Kartunya di sebelah sana.", "Pipiku memang empuk, tapi ini bukan tombol."] },
+  { "zone": "hidung", "expression": "surprised", "motion": "jolt", "lines": ["Hatsyi! Jangan pencet hidungku.", "Hidungku bukan bel rumah!"] },
+  { "zone": "mata", "expression": "sleepy", "motion": "shake", "lines": ["Aduh, jangan dicolok! Nanti aku salah baca kartu.", "Gelap! Oh, itu jarimu."] },
+  { "zone": "kumis", "expression": "laughing", "motion": "shake", "lines": ["Hihi, geli! Kumisku jangan ditarik.", "Ini kumis, bukan senar gitar."] },
+  { "zone": "telinga", "expression": "curious", "motion": "tilt", "lines": ["Aku dengar, kok. Tidak usah diketuk.", "Telingaku sensitif. Bisik-bisik saja."] },
+  { "zone": "topi", "expression": "surprised", "motion": "squish", "lines": ["Topiku! Butuh tiga jam biar miringnya pas.", "Hati-hati, camilanku ada di dalam topi."] },
+  { "zone": "jubah", "expression": "laughing", "motion": "wiggle", "lines": ["Hahaha, itu perutku! Geli!", "Jubahnya baru disetrika, lho."] },
+  { "zone": "tongkat", "expression": "mystical", "motion": "tilt", "lines": ["Jangan dipegang, nanti ada yang berubah jadi ikan. Eh, boleh deh.", "Tongkat ini asli. Asli dari halaman belakang."] },
+  { "zone": "cakar", "expression": "happy", "motion": "purr", "lines": ["Tos! Cakarnya sudah kusembunyikan.", "Mau salaman? Purrr."] },
+  { "zone": "ekor", "expression": "surprised", "motion": "jolt", "lines": ["Hey, ekornya jangan dipegang!", "Ekorku punya pikiran sendiri."] },
+  { "zone": "bola", "expression": "mystical", "motion": "tilt", "lines": ["Aku lihat… ada yang suka pencet-pencet.", "Bola ini cuma pajangan. Jangan bilang siapa-siapa."] },
+  { "zone": "kartu", "expression": "surprised", "motion": "jolt", "lines": ["Heyy, kamu harus mulai bermain dulu untuk membuka kartu!", "Eits, belum boleh diintip. Tekan Mulai bermain dulu!", "Yah, kartunya kabur. Mulai bermain dulu, nanti dia mau dibuka."] },
+  { "zone": "bertubi", "expression": "laughing", "motion": "wiggle", "lines": ["Ampun, ampun! Ayo main kartunya saja."] }
+]
